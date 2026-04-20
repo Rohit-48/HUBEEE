@@ -1,0 +1,14 @@
+{
+  "sessions": [
+    {
+      "name": "workday",
+      "selected_project": "/home/giyu/Dev/api-server",
+      "screen": "Dashboard",
+      "filter": "active",
+      "focused_project": "/home/giyu/Dev/api-server",
+      "timer_started_at": null,
+      "recent_commands": ["git status", "open editor"],
+      "saved_at": "2026-04-20T09:30:00Z"
+    }
+  ]
+}
